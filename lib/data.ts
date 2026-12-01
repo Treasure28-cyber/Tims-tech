@@ -31,6 +31,6 @@ export const services = [
 
 // Primary WhatsApp is set to the first number supplied in the project brief.
 export const contact = { email: 'support@timstech.com', phones: ['09046116130', '+234 901 407 3802', '+234 812 345 6789'], whatsapp: '2349046116130' };
-export const naira = (amount: number) => `â‚¦${amount.toLocaleString('en-NG')}`;
+export const naira = (amount: number) => `\u20A6${amount.toLocaleString('en-NG')}`;
 export const whatsappUrl = (message: string) => `https://wa.me/${contact.whatsapp}?text=${encodeURIComponent(message)}`;
 
